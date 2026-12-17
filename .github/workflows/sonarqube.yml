@@ -34,6 +34,6 @@ jobs:
         with:
           fetch-depth: 0  # Full history needed for SonarQube blame data
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@59202af334b4ba7b5db01b701b8e79f8b3bef0f4 # v8.5
+        uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9.0
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
