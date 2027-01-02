@@ -1,3 +1,3 @@
 [tools]
-rust = { version = "1.100.0", components = "rustfmt,clippy" }
-just = "1.59.0"
+rust = { version = "1.101.0", components = "rustfmt,clippy" }
+just = "1.60.0"
